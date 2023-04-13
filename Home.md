@@ -1,4 +1,5 @@
 Welcome to the GC_Project wiki!
+
 /!\ This project is an old undocumented.
 
 GC_Project aim to be a clients manager with contract editor to automatically generate Word files.
